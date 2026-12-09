@@ -1,0 +1,30 @@
+{
+  "name": "gudangku",
+  "version": "1.0.0",
+  "description": "Consignment Part LGMG - Aplikasi Inventory Gudang",
+  "main": "main.js",
+  "author": "LGMG",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.gudangku.app",
+    "productName": "Consignment Part LGMG",
+    "directories": { "output": "dist" },
+    "files": ["main.js", "app/**/*"],
+    "win": {
+      "target": ["nsis", "portable"],
+      "icon": "app/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    }
+  }
+}
